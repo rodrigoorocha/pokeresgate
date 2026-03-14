@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéResgate — Compramos sua coleção Pokémon | Rio de Janeiro</title>
+    <meta name="description" content="Compramos coleções de cartas Pokémon no Rio de Janeiro. Avaliação honesta, pagamento rápido. Buscamos na sua casa!">
+    <link rel="icon" href="img/logo.png?v=2" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/5521975285450?text=Oi!%20Quero%20vender%20minha%20cole%C3%A7%C3%A3o%20Pok%C3%A9mon!" class="float-whatsapp" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.336 0-4.512-.767-6.262-2.064l-.438-.334-2.655.89.89-2.655-.334-.438A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    </a>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="header-brand">
+                <img src="img/logo-header.png?v=4" alt="PokéResgate" class="header-logo">
+            </a>
+            <nav class="header-nav">
+                <a href="#como-funciona">Como funciona</a>
+                <a href="#cartas">Cartas valiosas</a>
+                <a href="#sobre">Sobre</a>
+            </nav>
+            <a href="https://wa.me/5521975285450?text=Oi!%20Quero%20vender%20minha%20cole%C3%A7%C3%A3o%20Pok%C3%A9mon!" target="_blank" class="btn btn-red btn-sm">Vender agora</a>
+        </div>
+    </header>
+
+    <!-- HERO — foto de cartas full screen -->
+    <section class="hero" style="background:url('img/hero-cards.jpg?v=2') center/cover no-repeat #000">
+        <div class="hero-overlay"></div>
+        <div class="hero-center">
+            <h1 class="hero-title">Compramos sua<br>coleção Pokémon</h1>
+            <p class="hero-sub">Avaliação gratuita. Pagamento na hora. Buscamos no RJ.</p>
+            <a href="https://wa.me/5521975285450?text=Oi!%20Quero%20vender%20minha%20cole%C3%A7%C3%A3o%20Pok%C3%A9mon!" target="_blank" class="btn btn-green btn-lg">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.336 0-4.512-.767-6.262-2.064l-.438-.334-2.655.89.89-2.655-.334-.438A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+                Vender minha coleção
+            </a>
+        </div>
+    </section>
+
+    <!-- MAIN TITLE -->
+    <section class="section section-main" id="main">
+        <div class="container main-center">
+            <h1 class="main-title">Tem cartas Pokémon guardadas?<br><span>Compramos sua coleção.</span></h1>
+            <p class="main-desc">Avaliação gratuita, pagamento na hora. Buscamos na sua casa no Rio de Janeiro.</p>
+            <a href="https://wa.me/5521975285450?text=Oi!%20Quero%20vender%20minha%20cole%C3%A7%C3%A3o%20Pok%C3%A9mon!" target="_blank" class="btn btn-green btn-lg">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.336 0-4.512-.767-6.262-2.064l-.438-.334-2.655.89.89-2.655-.334-.438A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+                Quero vender minha coleção
+            </a>
+            <div class="main-stats">
+                <div class="stat"><strong>500+</strong><span>Cartas resgatadas</span></div>
+                <div class="stat-div"></div>
+                <div class="stat"><strong>24h</strong><span>Resposta rápida</span></div>
+                <div class="stat-div"></div>
+                <div class="stat"><strong>100%</strong><span>Satisfação</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section" id="como-funciona">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Como funciona</h2>
+                <p class="section-desc">Três passos simples</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">01</div>
+                    <div class="step-icon-wrap"><img src="img/icone-foto.png?v=2" alt="" class="step-icon"></div>
+                    <h3>Mande fotos</h3>
+                    <p>Tire fotos das cartas e envie pelo WhatsApp. Pode ser a coleção inteira.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">02</div>
+                    <div class="step-icon-wrap"><img src="img/icone-oferta.png?v=2" alt="" class="step-icon"></div>
+                    <h3>Receba uma oferta</h3>
+                    <p>Avaliamos cada carta e enviamos uma oferta justa em minutos.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">03</div>
+                    <div class="step-icon-wrap"><img src="img/icone-pagamento.png?v=2" alt="" class="step-icon"></div>
+                    <h3>Receba na hora</h3>
+                    <p>Buscamos no RJ e pagamos na hora. Pix ou dinheiro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARTAS VALIOSAS -->
+    <section class="section section-dark" id="cartas">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Cartas que valem uma fortuna</h2>
+                <p class="section-desc">Muita gente tem essas cartas guardadas e não faz ideia do valor</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card-item"><img src="img/charizard.png" alt="Charizard R$50.000+"></div>
+                <div class="card-item"><img src="img/pikachu-illustrator.png" alt="Pikachu Illustrator R$3.000.000+"></div>
+                <div class="card-item"><img src="img/blastoise.png" alt="Blastoise R$15.000+"></div>
+            </div>
+            <div class="cards-cta">
+                <p>Tem cartas guardadas? Descubra quanto valem.</p>
+                <a href="https://wa.me/5521975285450?text=Oi!%20Quero%20avaliar%20minhas%20cartas%20Pok%C3%A9mon!" target="_blank" class="btn btn-green">Avaliar minha coleção</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img"><img src="img/credibilidade.png" alt="Especialista"></div>
+                <div class="about-text">
+                    <h2 class="section-title left">Avaliação especializada e honesta</h2>
+                    <p class="about-desc">Somos apaixonados por Pokémon e entendemos o valor real de cada carta.</p>
+                    <ul class="about-list">
+                        <li>Avaliação gratuita e sem compromisso</li>
+                        <li>Pagamento justo e na hora</li>
+                        <li>Qualquer tamanho de coleção</li>
+                        <li>Buscamos na sua casa no RJ</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPA -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="map-grid">
+                <div class="map-text">
+                    <h2 class="section-title left">Atendemos todo o <span>Rio de Janeiro</span></h2>
+                    <p class="map-desc">Buscamos na sua casa ou mandamos mototáxi. Sem custo extra.</p>
+                    <div class="map-tags">
+                        <span>Zona Norte</span><span>Zona Sul</span><span>Zona Oeste</span><span>Centro</span><span>Barra</span><span>Tijuca</span><span>Copacabana</span><span>Niterói</span>
+                    </div>
+                    <a href="https://wa.me/5521975285450?text=Oi!%20Quero%20agendar%20uma%20busca!" target="_blank" class="btn btn-green" style="margin-top:20px">Agendar busca gratuita</a>
+                </div>
+                <div class="map-img"><img src="img/mapa-rj.png" alt="Mapa RJ"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section section-cta">
+        <div class="container cta-center">
+            <h2 class="section-title">Quer vender sua <span>coleção Pokémon?</span></h2>
+            <p class="cta-desc">Mande uma mensagem no WhatsApp com fotos das suas cartas. Respondemos em minutos.</p>
+            <a href="https://wa.me/5521975285450?text=Oi!%20Quero%20vender%20minha%20cole%C3%A7%C3%A3o%20Pok%C3%A9mon!" target="_blank" class="btn btn-green btn-lg">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.336 0-4.512-.767-6.262-2.064l-.438-.334-2.655.89.89-2.655-.334-.438A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+                Falar no WhatsApp agora
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <img src="img/logo-footer.png?v=4" alt="PokéResgate" class="footer-logo">
+            <p>PokéResgate &copy; 2025 — Rio de Janeiro</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

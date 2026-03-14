@@ -1,0 +1,8 @@
+node_modules/
+fix_logo.js
+remove_bg.js
+remove_bg.py
+img/hero-cards.png
+img/hero-banner.png
+package.json
+package-lock.json
